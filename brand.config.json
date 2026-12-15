@@ -33,7 +33,7 @@
         ],
         "oauth_redirect_uri_staging": "https://expeeng.vercel.app",
         "oauth_redirect_uri_production": "https://expeeng.vercel.app",
-        "oauth_app_id": ""
+        "oauth_app_id": "35e5mNiDZcrNBYGYUW3TR"
     },
     "derivws": {
         "staging": "https://api.derivws.com",
