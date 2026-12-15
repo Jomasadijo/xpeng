@@ -2,10 +2,10 @@
     "brand_name": "ex_peeng",
     "brand_logo": "brand/platform-logo.svg",
     "brand_logo_dark": "brand/platform-logo.svg",
-    "brand_domain": "expeeng.vercel.app",
+    "brand_domain": "https://expeeng.vercel.app",
     "brand_hostname": {
-        "staging": "expeeng.vercel.app",
-        "production": "expeeng.vercel.app"
+        "staging": "https://expeeng.vercel.app",
+        "production": "https://expeeng.vercel.app"
     },
     "platform": {
         "name": "ex_peeng",
@@ -19,8 +19,8 @@
         "staging": "https://home.deriv.com/dashboard/signup"
     },
     "deposit_url": {
-        "staging": "https://vercel.app",
-        "production": "https://vercel.app"
+        "staging": "https://expeeng.vercel.app",
+        "production": "https://expeeng.vercel.app"
     },
     "auth": {
         "staging": "https://auth.deriv.com",
